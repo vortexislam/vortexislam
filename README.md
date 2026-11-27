@@ -8,9 +8,7 @@
 
   <br/>
   
-  [![Portfolio](https://img.shields.io/badge/Portfolio-vortexislam.com-7c3aed?style=flat-square&logo=safari&logoColor=white)](https://vortexislam.com)
-  &nbsp;
-  [![GitHub](https://img.shields.io/badge/Site-vortexislam.github.io-10b981?style=flat-square&logo=github&logoColor=white)](https://vortexislam.github.io)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-islammustafa.dev-7c3aed?style=flat-square&logo=safari&logoColor=white)](https://islammustafa.dev)
 
 </div>
 
@@ -78,11 +76,9 @@
 
 <div align="center">
 
-  [![Portfolio](https://img.shields.io/badge/vortexislam.com-0a0e17?style=for-the-badge&logo=safari&logoColor=00d4ff)](https://vortexislam.com)
+  [![Portfolio](https://img.shields.io/badge/islammustafa.dev-0a0e17?style=for-the-badge&logo=safari&logoColor=00d4ff)](https://islammustafa.dev)
   &nbsp;
-  [![GitHub Pages](https://img.shields.io/badge/vortexislam.github.io-0a0e17?style=for-the-badge&logo=github&logoColor=7c3aed)](https://vortexislam.github.io)
-  &nbsp;
-  [![Email](https://img.shields.io/badge/Email-0a0e17?style=for-the-badge&logo=gmail&logoColor=f59e0b)](mailto:semo33444@gmail.com)
+  [![Email](https://img.shields.io/badge/Email-0a0e17?style=for-the-badge&logo=gmail&logoColor=f59e0b)](mailto:islam@islammustafa.dev)
 
 </div>
 
