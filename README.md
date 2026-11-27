@@ -79,6 +79,8 @@
   [![Portfolio](https://img.shields.io/badge/islammustafa.dev-0a0e17?style=for-the-badge&logo=safari&logoColor=00d4ff)](https://islammustafa.dev)
   &nbsp;
   [![Email](https://img.shields.io/badge/Email-0a0e17?style=for-the-badge&logo=gmail&logoColor=f59e0b)](mailto:islam@islammustafa.dev)
+  &nbsp;
+  [![WhatsApp](https://img.shields.io/badge/WhatsApp-0a0e17?style=for-the-badge&logo=whatsapp&logoColor=25d366)](https://wa.me/201093329517)
 
 </div>
 
