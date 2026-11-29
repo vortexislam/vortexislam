@@ -64,7 +64,13 @@
         <img src="https://raw.githubusercontent.com/vortexislam/vortexislam/main/assets/project_saas.svg" alt="Pharmacy SaaS Platform"/>
       </td>
       <td>
-        <img src="https://raw.githubusercontent.com/vortexislam/vortexislam/main/assets/project_health_app.svg" alt="Smart Health & Fitness App"/>
+        <a href="https://fitos.vortexislam.com/">
+          <img src="assets/azm-production-landing.webp" alt="AZM — Arabic landing page" width="360"/>
+        </a>
+        <br/>
+        <a href="https://fitos.vortexislam.com/#day">
+          <img src="assets/azm-production-day.webp" alt="AZM — A day with AZM feature preview" width="360"/>
+        </a>
       </td>
     </tr>
   </table>
